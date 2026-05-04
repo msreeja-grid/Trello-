@@ -1,4 +1,4 @@
-# Trello REST API
+# Trello API
 
 A FastAPI-based REST API for a Trello-style project management application.
 
